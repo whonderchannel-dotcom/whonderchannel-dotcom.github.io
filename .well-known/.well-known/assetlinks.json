@@ -1,0 +1,11 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hdgaming.minibusrush",
+      "sha256_cert_fingerprints":
+        ["9D:07:E8:76:49:81:E0:97:7B:0C:BD:12:5E:CC:EB:6B:CE:8A:0C:3D:9F:A8:B2:FD:C1:F8:FC:AE:D2:57:4D:E0"]
+    }
+  }
+]
